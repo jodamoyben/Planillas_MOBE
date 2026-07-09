@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MOBE Intelligence — plataforma de analítica de personas y planilla de MOBE Services Group.">
+    <meta name="theme-color" content="#0a1f3c">
+    <title>MOBE Intelligence · People &amp; Payroll Analytics</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%230a1f3c'/%3E%3Crect x='8' y='26' width='8' height='14' rx='1' fill='%2337d0f2'/%3E%3Cpath d='M18 40 V17 L24 9 L27 13 V40 Z' fill='%231f8fcc'/%3E%3Cpath d='M30 40 V23 H26 L34 13 L42 23 H38 V40 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .custom-scrollbar::-webkit-scrollbar { width: 8px; height: 8px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #0a1f3c; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #1f8fcc; }
+
+        /* Microanimaciones MOBE */
+        @keyframes mobe-fade-in { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes mobe-fade-in-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes mobe-shimmer { 0% { background-position: -400px 0; } 100% { background-position: 400px 0; } }
+        .animate-fade-in { animation: mobe-fade-in 0.5s ease-out both; }
+        .animate-fade-in-up { animation: mobe-fade-in-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .skeleton {
+            background: linear-gradient(90deg, #eef2f1 25%, #e2e8e6 37%, #eef2f1 63%);
+            background-size: 400px 100%;
+            animation: mobe-shimmer 1.4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
